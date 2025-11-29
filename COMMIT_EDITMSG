@@ -1,0 +1,9 @@
+Fix issue where user passwords were not displayed after reset
+
+Correctly parse JSON response from the password reset API endpoint in the users page component.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: c4d1f159-ea4b-4801-a5a6-e79977aa06b4
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 3b1785d3-4d45-4a02-a5fa-af5934089d81
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/a8cb2447-fbfc-4c30-8a8f-71b0a866be98/c4d1f159-ea4b-4801-a5a6-e79977aa06b4/4B8Qoxz
